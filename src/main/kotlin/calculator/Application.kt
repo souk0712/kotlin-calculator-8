@@ -1,7 +1,18 @@
 package calculator
 
+import camp.nextstep.edu.missionutils.Console
+
 fun main() {
     // TODO: 프로그램 구현
+
+private fun input(): List<Int> {
+    try {
+        println(INPUT_MESSAGE)
+        val input = Console.readLine()
+        return parseNumbers(input)
+    } catch (_: NumberFormatException) {
+        throw IllegalArgumentException(ERROR_MESSAGE)
+    }
 }
 
 private fun parseNumbers(input: String): List<Int> {
