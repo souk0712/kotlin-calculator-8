@@ -3,7 +3,10 @@ package calculator
 import camp.nextstep.edu.missionutils.Console
 
 fun main() {
-    // TODO: 프로그램 구현
+    val numbers = input()
+    val result = calculate(numbers)
+    printResult(result)
+}
 
 private fun input(): List<Int> {
     try {
